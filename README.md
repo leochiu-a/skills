@@ -21,6 +21,12 @@ Two things follow, and the rest of [DESIGN.md](DESIGN.md) follows from them: the
 | [`tdd`](skills/tdd/SKILL.md) | Red-green-refactor, one vertical slice at a time, testing at the public seam rather than internals | Step 2 of `/implement` |
 | [`code-review`](skills/code-review/SKILL.md) | Three independent axes — AC fidelity, repo conventions, and whether the green is trustworthy — reported side by side, never merged | Step 3 of `/implement` |
 
+Outside the loop:
+
+| Skill | What it does |
+| --- | --- |
+| [`human`](skills/human/SKILL.md) | Edits Chinese drafts — posts, technical write-ups, and on-page UI and data copy — to strip AI-sounding structures while keeping the author's facts and judgment |
+
 ### What to type
 
 **`/implement`**, and describe the requirement as precisely as you would in a ticket. The more precise the request, the more the AC step collapses into a single confirmation instead of a round of questions. Three exceptions:
